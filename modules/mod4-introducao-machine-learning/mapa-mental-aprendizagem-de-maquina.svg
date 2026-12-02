@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2700" height="1040" viewBox="0 0 2700 1040" role="img" aria-labelledby="title desc">
+<title id="title">Mapa mental — Aprendizagem de Máquina</title>
+<desc id="desc">Quatro ramos: aprendizagem supervisionada, não supervisionada, semissupervisionada e por reforço, com métodos, objetivos, exemplos, analogias e modelos.</desc>
+<rect width="2700" height="1040" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="19" fill="#24212b">
+<path d="M1175,510 C1170.0,510 1170.0,230 1165,230" fill="none" stroke="#ed74ff" stroke-width="1.7"/>
+<path d="M835,230 C797.5,230 797.5,55 760,55" fill="none" stroke="#ed74ff" stroke-width="1.7"/>
+<rect x="40" y="32.5" width="720" height="45" rx="22.5" fill="#fdf3ff" stroke="#ed74ff" stroke-width="1.7"/>
+<text x="400.0" text-anchor="middle" font-weight="400">
+<tspan x="400.0" y="61.0"><tspan font-weight="700">Método:</tspan> Treinamento com dados rotulados</tspan>
+</text>
+<path d="M835,230 C797.5,230 797.5,125 760,125" fill="none" stroke="#ed74ff" stroke-width="1.7"/>
+<rect x="40" y="102.5" width="720" height="45" rx="22.5" fill="#fdf3ff" stroke="#ed74ff" stroke-width="1.7"/>
+<text x="400.0" text-anchor="middle" font-weight="400">
+<tspan x="400.0" y="131.0"><tspan font-weight="700">Objetivo:</tspan> Mapear entradas para saídas corretas</tspan>
+</text>
+<path d="M835,230 C797.5,230 797.5,195 760,195" fill="none" stroke="#ed74ff" stroke-width="1.7"/>
+<rect x="40" y="172.5" width="720" height="45" rx="22.5" fill="#fdf3ff" stroke="#ed74ff" stroke-width="1.7"/>
+<text x="400.0" text-anchor="middle" font-weight="400">
+<tspan x="400.0" y="201.0"><tspan font-weight="700">Exemplo:</tspan> Classificação de e-mails em spam e não spam</tspan>
+</text>
+<path d="M835,230 C797.5,230 797.5,280 760,280" fill="none" stroke="#ed74ff" stroke-width="1.7"/>
+<rect x="40" y="245.0" width="720" height="70" rx="24" fill="#fdf3ff" stroke="#ed74ff" stroke-width="1.7"/>
+<text x="400.0" text-anchor="middle" font-weight="400">
+<tspan x="400.0" y="273.5"><tspan font-weight="700">Analogia:</tspan> Ensinar uma criança a reconhecer frutas mostrando exemplos e</tspan>
+<tspan x="400.0" y="298.5">dizendo o nome de cada uma</tspan>
+</text>
+<path d="M835,230 C797.5,230 797.5,390 760,390" fill="none" stroke="#ed74ff" stroke-width="1.7"/>
+<rect x="590" y="367.5" width="170" height="45" rx="22.5" fill="#fdf3ff" stroke="#ed74ff" stroke-width="1.7"/>
+<text x="675.0" text-anchor="middle" font-weight="700">
+<tspan x="675.0" y="396.0">Modelos</tspan>
+</text>
+<path d="M590,390 C555.0,390 555.0,360.0 520,360.0" fill="none" stroke="#ed74ff" stroke-width="1.7"/>
+<rect x="240" y="337.5" width="280" height="45" rx="22.5" fill="#fdf3ff" stroke="#ed74ff" stroke-width="1.7"/>
+<text x="380.0" text-anchor="middle" font-weight="400">
+<tspan x="380.0" y="366.0">Naive Bayes</tspan>
+</text>
+<path d="M590,390 C555.0,390 555.0,420.0 520,420.0" fill="none" stroke="#ed74ff" stroke-width="1.7"/>
+<rect x="240" y="397.5" width="280" height="45" rx="22.5" fill="#fdf3ff" stroke="#ed74ff" stroke-width="1.7"/>
+<text x="380.0" text-anchor="middle" font-weight="400">
+<tspan x="380.0" y="426.0">SVM</tspan>
+</text>
+<rect x="835" y="196.0" width="330" height="68" rx="24" fill="#fdf3ff" stroke="#ed74ff" stroke-width="1.7"/>
+<text x="1000.0" text-anchor="middle" font-weight="700">
+<tspan x="1000.0" y="236.0">Aprendizagem Supervisionada</tspan>
+</text>
+<path d="M1525,510 C1530.0,510 1530.0,230 1535,230" fill="none" stroke="#9361ff" stroke-width="1.7"/>
+<path d="M1865,230 C1902.5,230 1902.5,55 1940,55" fill="none" stroke="#9361ff" stroke-width="1.7"/>
+<rect x="1940" y="32.5" width="720" height="45" rx="22.5" fill="#f3edff" stroke="#9361ff" stroke-width="1.7"/>
+<text x="2300.0" text-anchor="middle" font-weight="400">
+<tspan x="2300.0" y="61.0"><tspan font-weight="700">Método:</tspan> Trabalho com dados não rotulados</tspan>
+</text>
+<path d="M1865,230 C1902.5,230 1902.5,125 1940,125" fill="none" stroke="#9361ff" stroke-width="1.7"/>
+<rect x="1940" y="102.5" width="720" height="45" rx="22.5" fill="#f3edff" stroke="#9361ff" stroke-width="1.7"/>
+<text x="2300.0" text-anchor="middle" font-weight="400">
+<tspan x="2300.0" y="131.0"><tspan font-weight="700">Objetivo:</tspan> Encontrar padrões e agrupamentos sem rótulos prévios</tspan>
+</text>
+<path d="M1865,230 C1902.5,230 1902.5,195 1940,195" fill="none" stroke="#9361ff" stroke-width="1.7"/>
+<rect x="1940" y="172.5" width="720" height="45" rx="22.5" fill="#f3edff" stroke="#9361ff" stroke-width="1.7"/>
+<text x="2300.0" text-anchor="middle" font-weight="400">
+<tspan x="2300.0" y="201.0"><tspan font-weight="700">Exemplo:</tspan> Segmentação de clientes em uma empresa</tspan>
+</text>
+<path d="M1865,230 C1902.5,230 1902.5,280 1940,280" fill="none" stroke="#9361ff" stroke-width="1.7"/>
+<rect x="1940" y="245.0" width="720" height="70" rx="24" fill="#f3edff" stroke="#9361ff" stroke-width="1.7"/>
+<text x="2300.0" text-anchor="middle" font-weight="400">
+<tspan x="2300.0" y="273.5"><tspan font-weight="700">Analogia:</tspan> Um biólogo observa espécies e as agrupa por semelhança, sem</tspan>
+<tspan x="2300.0" y="298.5">nomes prévios</tspan>
+</text>
+<path d="M1865,230 C1902.5,230 1902.5,390 1940,390" fill="none" stroke="#9361ff" stroke-width="1.7"/>
+<rect x="1940" y="367.5" width="170" height="45" rx="22.5" fill="#f3edff" stroke="#9361ff" stroke-width="1.7"/>
+<text x="2025.0" text-anchor="middle" font-weight="700">
+<tspan x="2025.0" y="396.0">Modelos</tspan>
+</text>
+<path d="M2110,390 C2165.0,390 2165.0,360.0 2220,360.0" fill="none" stroke="#9361ff" stroke-width="1.7"/>
+<rect x="2220" y="337.5" width="280" height="45" rx="22.5" fill="#f3edff" stroke="#9361ff" stroke-width="1.7"/>
+<text x="2360.0" text-anchor="middle" font-weight="400">
+<tspan x="2360.0" y="366.0">K-means</tspan>
+</text>
+<path d="M2110,390 C2165.0,390 2165.0,420.0 2220,420.0" fill="none" stroke="#9361ff" stroke-width="1.7"/>
+<rect x="2220" y="397.5" width="280" height="45" rx="22.5" fill="#f3edff" stroke="#9361ff" stroke-width="1.7"/>
+<text x="2360.0" text-anchor="middle" font-weight="400">
+<tspan x="2360.0" y="426.0">DBSCAN</tspan>
+</text>
+<rect x="1535" y="196.0" width="330" height="68" rx="24" fill="#f3edff" stroke="#9361ff" stroke-width="1.7"/>
+<text x="1700.0" text-anchor="middle" font-weight="700">
+<tspan x="1700.0" y="223.5">Aprendizagem Não</tspan>
+<tspan x="1700.0" y="248.5">Supervisionada</tspan>
+</text>
+<path d="M1175,510 C1170.0,510 1170.0,780 1165,780" fill="none" stroke="#ba79ff" stroke-width="1.7"/>
+<path d="M835,780 C797.5,780 797.5,610 760,610" fill="none" stroke="#ba79ff" stroke-width="1.7"/>
+<rect x="40" y="587.5" width="720" height="45" rx="22.5" fill="#f8f1ff" stroke="#ba79ff" stroke-width="1.7"/>
+<text x="400.0" text-anchor="middle" font-weight="400">
+<tspan x="400.0" y="616.0"><tspan font-weight="700">Método:</tspan> Combinação de dados rotulados e não rotulados</tspan>
+</text>
+<path d="M835,780 C797.5,780 797.5,695 760,695" fill="none" stroke="#ba79ff" stroke-width="1.7"/>
+<rect x="40" y="660.0" width="720" height="70" rx="24" fill="#f8f1ff" stroke="#ba79ff" stroke-width="1.7"/>
+<text x="400.0" text-anchor="middle" font-weight="400">
+<tspan x="400.0" y="688.5"><tspan font-weight="700">Objetivo:</tspan> Usar poucos exemplos rotulados para guiar o aprendizado e melhorar</tspan>
+<tspan x="400.0" y="713.5">com os dados não rotulados</tspan>
+</text>
+<path d="M835,780 C797.5,780 797.5,780 760,780" fill="none" stroke="#ba79ff" stroke-width="1.7"/>
+<rect x="40" y="757.5" width="720" height="45" rx="22.5" fill="#f8f1ff" stroke="#ba79ff" stroke-width="1.7"/>
+<text x="400.0" text-anchor="middle" font-weight="400">
+<tspan x="400.0" y="786.0"><tspan font-weight="700">Exemplo:</tspan> Classificação de textos com poucos documentos rotulados</tspan>
+</text>
+<path d="M835,780 C797.5,780 797.5,865 760,865" fill="none" stroke="#ba79ff" stroke-width="1.7"/>
+<rect x="40" y="830.0" width="720" height="70" rx="24" fill="#f8f1ff" stroke="#ba79ff" stroke-width="1.7"/>
+<text x="400.0" text-anchor="middle" font-weight="400">
+<tspan x="400.0" y="858.5"><tspan font-weight="700">Analogia:</tspan> Um estudante aprende com poucas respostas certas e explora o</tspan>
+<tspan x="400.0" y="883.5">restante sozinho</tspan>
+</text>
+<path d="M835,780 C797.5,780 797.5,970 760,970" fill="none" stroke="#ba79ff" stroke-width="1.7"/>
+<rect x="590" y="947.5" width="170" height="45" rx="22.5" fill="#f8f1ff" stroke="#ba79ff" stroke-width="1.7"/>
+<text x="675.0" text-anchor="middle" font-weight="700">
+<tspan x="675.0" y="976.0">Modelo</tspan>
+</text>
+<path d="M590,970 C555.0,970 555.0,970.0 520,970.0" fill="none" stroke="#ba79ff" stroke-width="1.7"/>
+<rect x="240" y="947.5" width="280" height="45" rx="22.5" fill="#f8f1ff" stroke="#ba79ff" stroke-width="1.7"/>
+<text x="380.0" text-anchor="middle" font-weight="400">
+<tspan x="380.0" y="976.0">Semi-Supervised SVM</tspan>
+</text>
+<rect x="835" y="746.0" width="330" height="68" rx="24" fill="#f8f1ff" stroke="#ba79ff" stroke-width="1.7"/>
+<text x="1000.0" text-anchor="middle" font-weight="700">
+<tspan x="1000.0" y="773.5">Aprendizagem</tspan>
+<tspan x="1000.0" y="798.5">Semissupervisionada</tspan>
+</text>
+<path d="M1525,510 C1530.0,510 1530.0,780 1535,780" fill="none" stroke="#72b1ff" stroke-width="1.7"/>
+<path d="M1865,780 C1902.5,780 1902.5,610 1940,610" fill="none" stroke="#72b1ff" stroke-width="1.7"/>
+<rect x="1940" y="587.5" width="720" height="45" rx="22.5" fill="#f0f7ff" stroke="#72b1ff" stroke-width="1.7"/>
+<text x="2300.0" text-anchor="middle" font-weight="400">
+<tspan x="2300.0" y="616.0"><tspan font-weight="700">Método:</tspan> Aprendizado por tentativa e erro, interagindo com um ambiente</tspan>
+</text>
+<path d="M1865,780 C1902.5,780 1902.5,695 1940,695" fill="none" stroke="#72b1ff" stroke-width="1.7"/>
+<rect x="1940" y="672.5" width="720" height="45" rx="22.5" fill="#f0f7ff" stroke="#72b1ff" stroke-width="1.7"/>
+<text x="2300.0" text-anchor="middle" font-weight="400">
+<tspan x="2300.0" y="701.0"><tspan font-weight="700">Objetivo:</tspan> Maximizar a recompensa acumulada ao longo das interações</tspan>
+</text>
+<path d="M1865,780 C1902.5,780 1902.5,780 1940,780" fill="none" stroke="#72b1ff" stroke-width="1.7"/>
+<rect x="1940" y="757.5" width="720" height="45" rx="22.5" fill="#f0f7ff" stroke="#72b1ff" stroke-width="1.7"/>
+<text x="2300.0" text-anchor="middle" font-weight="400">
+<tspan x="2300.0" y="786.0"><tspan font-weight="700">Exemplo:</tspan> Jogo de xadrez com agente de IA</tspan>
+</text>
+<path d="M1865,780 C1902.5,780 1902.5,865 1940,865" fill="none" stroke="#72b1ff" stroke-width="1.7"/>
+<rect x="1940" y="842.5" width="720" height="45" rx="22.5" fill="#f0f7ff" stroke="#72b1ff" stroke-width="1.7"/>
+<text x="2300.0" text-anchor="middle" font-weight="400">
+<tspan x="2300.0" y="871.0"><tspan font-weight="700">Analogia:</tspan> Treinar um cachorro com petiscos para incentivar comportamentos</tspan>
+</text>
+<path d="M1865,780 C1902.5,780 1902.5,970 1940,970" fill="none" stroke="#72b1ff" stroke-width="1.7"/>
+<rect x="1940" y="947.5" width="170" height="45" rx="22.5" fill="#f0f7ff" stroke="#72b1ff" stroke-width="1.7"/>
+<text x="2025.0" text-anchor="middle" font-weight="700">
+<tspan x="2025.0" y="976.0">Modelos</tspan>
+</text>
+<path d="M2110,970 C2165.0,970 2165.0,940.0 2220,940.0" fill="none" stroke="#72b1ff" stroke-width="1.7"/>
+<rect x="2220" y="917.5" width="280" height="45" rx="22.5" fill="#f0f7ff" stroke="#72b1ff" stroke-width="1.7"/>
+<text x="2360.0" text-anchor="middle" font-weight="400">
+<tspan x="2360.0" y="946.0">Q-Learning</tspan>
+</text>
+<path d="M2110,970 C2165.0,970 2165.0,1000.0 2220,1000.0" fill="none" stroke="#72b1ff" stroke-width="1.7"/>
+<rect x="2220" y="977.5" width="280" height="45" rx="22.5" fill="#f0f7ff" stroke="#72b1ff" stroke-width="1.7"/>
+<text x="2360.0" text-anchor="middle" font-weight="400">
+<tspan x="2360.0" y="1006.0">Deep Q-Network</tspan>
+</text>
+<rect x="1535" y="746.0" width="330" height="68" rx="24" fill="#f0f7ff" stroke="#72b1ff" stroke-width="1.7"/>
+<text x="1700.0" text-anchor="middle" font-weight="700">
+<tspan x="1700.0" y="786.0">Aprendizagem por Reforço</tspan>
+</text>
+<rect x="1175" y="467.0" width="350" height="86" rx="24" fill="#fdf1ff" stroke="#ed74ff" stroke-width="1.7"/>
+<text x="1350.0" text-anchor="middle" font-weight="700">
+<tspan x="1350.0" y="516.0">Aprendizagem de Máquina</tspan>
+</text>
+</g></svg>
